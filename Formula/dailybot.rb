@@ -3,8 +3,8 @@ class Dailybot < Formula
 
   desc "The command-line bridge between humans and agents"
   homepage "https://www.dailybot.com"
-  url "https://files.pythonhosted.org/packages/source/d/dailybot-cli/dailybot_cli-3.29.6.tar.gz"
-  sha256 "bfc20f75683ea944c2c8f4eaa6b08f47c7e3ca03443da95dd9d4fc4251137a6e"
+  url "https://files.pythonhosted.org/packages/source/d/dailybot-cli/dailybot_cli-3.30.0.tar.gz"
+  sha256 "efe292eadfc956a822de5f89c699cc4f27c324aae8c2dfe9a1a6542790c9df23"
   license "MIT"
 
   depends_on "python@3.12"
